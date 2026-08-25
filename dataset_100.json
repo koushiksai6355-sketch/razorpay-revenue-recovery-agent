@@ -1,0 +1,1552 @@
+[
+  {
+    "event_id": "evt_1001_3474",
+    "order_id": "rzp_ord_1001",
+    "customer_id": "cust_2001",
+    "customer_name": "User_1",
+    "customer_phone": "+919876500001",
+    "amount": 711.59,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1002_1922",
+    "order_id": "rzp_ord_1002",
+    "customer_id": "cust_2002",
+    "customer_name": "User_2",
+    "customer_phone": "+919876500002",
+    "amount": 1685.07,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1003_4796",
+    "order_id": "rzp_ord_1003",
+    "customer_id": "cust_2003",
+    "customer_name": "User_3",
+    "customer_phone": "+919876500003",
+    "amount": 1237.98,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1004_3093",
+    "order_id": "rzp_ord_1004",
+    "customer_id": "cust_2004",
+    "customer_name": "User_4",
+    "customer_phone": "+919876500004",
+    "amount": 1295.41,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1005_2789",
+    "order_id": "rzp_ord_1005",
+    "customer_id": "cust_2005",
+    "customer_name": "User_5",
+    "customer_phone": "+919876500005",
+    "amount": 724.56,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1006_5042",
+    "order_id": "rzp_ord_1006",
+    "customer_id": "cust_2006",
+    "customer_name": "User_6",
+    "customer_phone": "+919876500006",
+    "amount": 4064.92,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1007_1058",
+    "order_id": "rzp_ord_1007",
+    "customer_id": "cust_2007",
+    "customer_name": "User_7",
+    "customer_phone": "+919876500007",
+    "amount": 7379.16,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1008_4061",
+    "order_id": "rzp_ord_1008",
+    "customer_id": "cust_2008",
+    "customer_name": "User_8",
+    "customer_phone": "+919876500008",
+    "amount": 6433.18,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1009_7870",
+    "order_id": "rzp_ord_1009",
+    "customer_id": "cust_2009",
+    "customer_name": "User_9",
+    "customer_phone": "+919876500009",
+    "amount": 2329.17,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1010_1870",
+    "order_id": "rzp_ord_1010",
+    "customer_id": "cust_2010",
+    "customer_name": "User_10",
+    "customer_phone": "+919876500010",
+    "amount": 1287.34,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": true
+  },
+  {
+    "event_id": "evt_1011_8263",
+    "order_id": "rzp_ord_1011",
+    "customer_id": "cust_2011",
+    "customer_name": "User_11",
+    "customer_phone": "+919876500011",
+    "amount": 5630.67,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1012_9757",
+    "order_id": "rzp_ord_1011",
+    "customer_id": "cust_2012",
+    "customer_name": "User_12",
+    "customer_phone": "+919876500012",
+    "amount": 5056.94,
+    "error_code": "BANK_SERVER_DOWN",
+    "category": "INFRA_FAILURE",
+    "confidence_score": 0.86,
+    "ground_truth_optimal_strategy": "alternate_method",
+    "ground_truth_will_convert_on": [
+      "alternate_method"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1013_3638",
+    "order_id": "rzp_ord_1013",
+    "customer_id": "cust_2013",
+    "customer_name": "User_13",
+    "customer_phone": "+919876500013",
+    "amount": 1168.8,
+    "error_code": "BANK_SERVER_DOWN",
+    "category": "INFRA_FAILURE",
+    "confidence_score": 0.86,
+    "ground_truth_optimal_strategy": "alternate_method",
+    "ground_truth_will_convert_on": [
+      "alternate_method"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1014_4254",
+    "order_id": "rzp_ord_1014",
+    "customer_id": "cust_2014",
+    "customer_name": "User_14",
+    "customer_phone": "+919876500014",
+    "amount": 8025.34,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1015_1412",
+    "order_id": "rzp_ord_1015",
+    "customer_id": "cust_2015",
+    "customer_name": "User_15",
+    "customer_phone": "+919876500015",
+    "amount": 6487.86,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1016_9866",
+    "order_id": "rzp_ord_1016",
+    "customer_id": "cust_2016",
+    "customer_name": "User_16",
+    "customer_phone": "+919876500016",
+    "amount": 7070.08,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1017_4420",
+    "order_id": "rzp_ord_1017",
+    "customer_id": "cust_2017",
+    "customer_name": "User_17",
+    "customer_phone": "+919876500017",
+    "amount": 7864.11,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1018_4283",
+    "order_id": "rzp_ord_1018",
+    "customer_id": "cust_2018",
+    "customer_name": "User_18",
+    "customer_phone": "+919876500018",
+    "amount": 5902.32,
+    "error_code": "BANK_SERVER_DOWN",
+    "category": "INFRA_FAILURE",
+    "confidence_score": 0.86,
+    "ground_truth_optimal_strategy": "alternate_method",
+    "ground_truth_will_convert_on": [
+      "alternate_method"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1019_7030",
+    "order_id": "rzp_ord_1019",
+    "customer_id": "cust_2019",
+    "customer_name": "User_19",
+    "customer_phone": "+919876500019",
+    "amount": 3518.8,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1020_2540",
+    "order_id": "rzp_ord_1020",
+    "customer_id": "cust_2020",
+    "customer_name": "User_20",
+    "customer_phone": "+919876500020",
+    "amount": 5676.61,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": true
+  },
+  {
+    "event_id": "evt_1021_4414",
+    "order_id": "rzp_ord_1021",
+    "customer_id": "cust_2021",
+    "customer_name": "User_21",
+    "customer_phone": "+919876500021",
+    "amount": 1887.92,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1022_3918",
+    "order_id": "rzp_ord_1022",
+    "customer_id": "cust_2022",
+    "customer_name": "User_22",
+    "customer_phone": "+919876500022",
+    "amount": 2365.73,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1023_1288",
+    "order_id": "rzp_ord_1023",
+    "customer_id": "cust_2023",
+    "customer_name": "User_23",
+    "customer_phone": "+919876500023",
+    "amount": 2445.91,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1024_1595",
+    "order_id": "rzp_ord_1024",
+    "customer_id": "cust_2024",
+    "customer_name": "User_24",
+    "customer_phone": "+919876500024",
+    "amount": 3908.9,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1025_3831",
+    "order_id": "rzp_ord_1025",
+    "customer_id": "cust_2025",
+    "customer_name": "User_25",
+    "customer_phone": "+919876500025",
+    "amount": 7948.12,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1026_9230",
+    "order_id": "rzp_ord_1026",
+    "customer_id": "cust_2026",
+    "customer_name": "User_26",
+    "customer_phone": "+919876500026",
+    "amount": 3861.87,
+    "error_code": "BANK_SERVER_DOWN",
+    "category": "INFRA_FAILURE",
+    "confidence_score": 0.86,
+    "ground_truth_optimal_strategy": "alternate_method",
+    "ground_truth_will_convert_on": [
+      "alternate_method"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1027_2256",
+    "order_id": "rzp_ord_1027",
+    "customer_id": "cust_2027",
+    "customer_name": "User_27",
+    "customer_phone": "+919876500027",
+    "amount": 1713.41,
+    "error_code": "BANK_SERVER_DOWN",
+    "category": "INFRA_FAILURE",
+    "confidence_score": 0.86,
+    "ground_truth_optimal_strategy": "alternate_method",
+    "ground_truth_will_convert_on": [
+      "alternate_method"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1028_7722",
+    "order_id": "rzp_ord_1027",
+    "customer_id": "cust_2028",
+    "customer_name": "User_28",
+    "customer_phone": "+919876500028",
+    "amount": 5080.31,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1029_4594",
+    "order_id": "rzp_ord_1029",
+    "customer_id": "cust_2029",
+    "customer_name": "User_29",
+    "customer_phone": "+919876500029",
+    "amount": 8130.49,
+    "error_code": "BANK_SERVER_DOWN",
+    "category": "INFRA_FAILURE",
+    "confidence_score": 0.86,
+    "ground_truth_optimal_strategy": "alternate_method",
+    "ground_truth_will_convert_on": [
+      "alternate_method"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1030_2244",
+    "order_id": "rzp_ord_1030",
+    "customer_id": "cust_2030",
+    "customer_name": "User_30",
+    "customer_phone": "+919876500030",
+    "amount": 8976.27,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": true
+  },
+  {
+    "event_id": "evt_1031_1424",
+    "order_id": "rzp_ord_1031",
+    "customer_id": "cust_2031",
+    "customer_name": "User_31",
+    "customer_phone": "+919876500031",
+    "amount": 1271.73,
+    "error_code": "BANK_SERVER_DOWN",
+    "category": "INFRA_FAILURE",
+    "confidence_score": 0.86,
+    "ground_truth_optimal_strategy": "alternate_method",
+    "ground_truth_will_convert_on": [
+      "alternate_method"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1032_2439",
+    "order_id": "rzp_ord_1032",
+    "customer_id": "cust_2032",
+    "customer_name": "User_32",
+    "customer_phone": "+919876500032",
+    "amount": 1798.15,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1033_4462",
+    "order_id": "rzp_ord_1033",
+    "customer_id": "cust_2033",
+    "customer_name": "User_33",
+    "customer_phone": "+919876500033",
+    "amount": 5568.48,
+    "error_code": "BANK_SERVER_DOWN",
+    "category": "INFRA_FAILURE",
+    "confidence_score": 0.86,
+    "ground_truth_optimal_strategy": "alternate_method",
+    "ground_truth_will_convert_on": [
+      "alternate_method"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1034_5761",
+    "order_id": "rzp_ord_1034",
+    "customer_id": "cust_2034",
+    "customer_name": "User_34",
+    "customer_phone": "+919876500034",
+    "amount": 8966.03,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1035_1103",
+    "order_id": "rzp_ord_1035",
+    "customer_id": "cust_2035",
+    "customer_name": "User_35",
+    "customer_phone": "+919876500035",
+    "amount": 7815.63,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1036_5832",
+    "order_id": "rzp_ord_1036",
+    "customer_id": "cust_2036",
+    "customer_name": "User_36",
+    "customer_phone": "+919876500036",
+    "amount": 6293.54,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1037_4061",
+    "order_id": "rzp_ord_1037",
+    "customer_id": "cust_2037",
+    "customer_name": "User_37",
+    "customer_phone": "+919876500037",
+    "amount": 7032.09,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1038_5083",
+    "order_id": "rzp_ord_1038",
+    "customer_id": "cust_2038",
+    "customer_name": "User_38",
+    "customer_phone": "+919876500038",
+    "amount": 4194.5,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1039_7856",
+    "order_id": "rzp_ord_1039",
+    "customer_id": "cust_2039",
+    "customer_name": "User_39",
+    "customer_phone": "+919876500039",
+    "amount": 8760.05,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1040_8833",
+    "order_id": "rzp_ord_1040",
+    "customer_id": "cust_2040",
+    "customer_name": "User_40",
+    "customer_phone": "+919876500040",
+    "amount": 8256.34,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": true
+  },
+  {
+    "event_id": "evt_1041_5568",
+    "order_id": "rzp_ord_1041",
+    "customer_id": "cust_2041",
+    "customer_name": "User_41",
+    "customer_phone": "+919876500041",
+    "amount": 7653.19,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1042_7861",
+    "order_id": "rzp_ord_1042",
+    "customer_id": "cust_2042",
+    "customer_name": "User_42",
+    "customer_phone": "+919876500042",
+    "amount": 1798.13,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1043_9300",
+    "order_id": "rzp_ord_1043",
+    "customer_id": "cust_2043",
+    "customer_name": "User_43",
+    "customer_phone": "+919876500043",
+    "amount": 8603.75,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1044_5396",
+    "order_id": "rzp_ord_1043",
+    "customer_id": "cust_2044",
+    "customer_name": "User_44",
+    "customer_phone": "+919876500044",
+    "amount": 5590.03,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1045_8907",
+    "order_id": "rzp_ord_1045",
+    "customer_id": "cust_2045",
+    "customer_name": "User_45",
+    "customer_phone": "+919876500045",
+    "amount": 8396.34,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1046_3167",
+    "order_id": "rzp_ord_1046",
+    "customer_id": "cust_2046",
+    "customer_name": "User_46",
+    "customer_phone": "+919876500046",
+    "amount": 2534.34,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1047_1770",
+    "order_id": "rzp_ord_1047",
+    "customer_id": "cust_2047",
+    "customer_name": "User_47",
+    "customer_phone": "+919876500047",
+    "amount": 8548.07,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1048_9800",
+    "order_id": "rzp_ord_1048",
+    "customer_id": "cust_2048",
+    "customer_name": "User_48",
+    "customer_phone": "+919876500048",
+    "amount": 7435.2,
+    "error_code": "BANK_SERVER_DOWN",
+    "category": "INFRA_FAILURE",
+    "confidence_score": 0.86,
+    "ground_truth_optimal_strategy": "alternate_method",
+    "ground_truth_will_convert_on": [
+      "alternate_method"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1049_2155",
+    "order_id": "rzp_ord_1049",
+    "customer_id": "cust_2049",
+    "customer_name": "User_49",
+    "customer_phone": "+919876500049",
+    "amount": 7008.59,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1050_2485",
+    "order_id": "rzp_ord_1050",
+    "customer_id": "cust_2050",
+    "customer_name": "User_50",
+    "customer_phone": "+919876500050",
+    "amount": 8547.21,
+    "error_code": "BANK_SERVER_DOWN",
+    "category": "INFRA_FAILURE",
+    "confidence_score": 0.86,
+    "ground_truth_optimal_strategy": "alternate_method",
+    "ground_truth_will_convert_on": [
+      "alternate_method"
+    ],
+    "user_opted_out": true
+  },
+  {
+    "event_id": "evt_1051_4807",
+    "order_id": "rzp_ord_1051",
+    "customer_id": "cust_2051",
+    "customer_name": "User_51",
+    "customer_phone": "+919876500051",
+    "amount": 7914.68,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1052_7796",
+    "order_id": "rzp_ord_1052",
+    "customer_id": "cust_2052",
+    "customer_name": "User_52",
+    "customer_phone": "+919876500052",
+    "amount": 8394.76,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1053_4590",
+    "order_id": "rzp_ord_1053",
+    "customer_id": "cust_2053",
+    "customer_name": "User_53",
+    "customer_phone": "+919876500053",
+    "amount": 6559.07,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1054_5657",
+    "order_id": "rzp_ord_1054",
+    "customer_id": "cust_2054",
+    "customer_name": "User_54",
+    "customer_phone": "+919876500054",
+    "amount": 4222.85,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1055_1576",
+    "order_id": "rzp_ord_1055",
+    "customer_id": "cust_2055",
+    "customer_name": "User_55",
+    "customer_phone": "+919876500055",
+    "amount": 2606.2,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1056_3070",
+    "order_id": "rzp_ord_1056",
+    "customer_id": "cust_2056",
+    "customer_name": "User_56",
+    "customer_phone": "+919876500056",
+    "amount": 5499.62,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1057_7369",
+    "order_id": "rzp_ord_1057",
+    "customer_id": "cust_2057",
+    "customer_name": "User_57",
+    "customer_phone": "+919876500057",
+    "amount": 560.12,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1058_9147",
+    "order_id": "rzp_ord_1058",
+    "customer_id": "cust_2058",
+    "customer_name": "User_58",
+    "customer_phone": "+919876500058",
+    "amount": 2445.01,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1059_3141",
+    "order_id": "rzp_ord_1059",
+    "customer_id": "cust_2059",
+    "customer_name": "User_59",
+    "customer_phone": "+919876500059",
+    "amount": 1101.29,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1060_2190",
+    "order_id": "rzp_ord_1060",
+    "customer_id": "cust_2060",
+    "customer_name": "User_60",
+    "customer_phone": "+919876500060",
+    "amount": 2320.01,
+    "error_code": "BANK_SERVER_DOWN",
+    "category": "INFRA_FAILURE",
+    "confidence_score": 0.86,
+    "ground_truth_optimal_strategy": "alternate_method",
+    "ground_truth_will_convert_on": [
+      "alternate_method"
+    ],
+    "user_opted_out": true
+  },
+  {
+    "event_id": "evt_1061_3186",
+    "order_id": "rzp_ord_1061",
+    "customer_id": "cust_2061",
+    "customer_name": "User_61",
+    "customer_phone": "+919876500061",
+    "amount": 5396.8,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1062_2713",
+    "order_id": "rzp_ord_1062",
+    "customer_id": "cust_2062",
+    "customer_name": "User_62",
+    "customer_phone": "+919876500062",
+    "amount": 7362.72,
+    "error_code": "BANK_SERVER_DOWN",
+    "category": "INFRA_FAILURE",
+    "confidence_score": 0.86,
+    "ground_truth_optimal_strategy": "alternate_method",
+    "ground_truth_will_convert_on": [
+      "alternate_method"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1063_4188",
+    "order_id": "rzp_ord_1063",
+    "customer_id": "cust_2063",
+    "customer_name": "User_63",
+    "customer_phone": "+919876500063",
+    "amount": 6100.35,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1064_7560",
+    "order_id": "rzp_ord_1064",
+    "customer_id": "cust_2064",
+    "customer_name": "User_64",
+    "customer_phone": "+919876500064",
+    "amount": 4468.71,
+    "error_code": "BANK_SERVER_DOWN",
+    "category": "INFRA_FAILURE",
+    "confidence_score": 0.86,
+    "ground_truth_optimal_strategy": "alternate_method",
+    "ground_truth_will_convert_on": [
+      "alternate_method"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1065_7553",
+    "order_id": "rzp_ord_1065",
+    "customer_id": "cust_2065",
+    "customer_name": "User_65",
+    "customer_phone": "+919876500065",
+    "amount": 1014.21,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1066_2711",
+    "order_id": "rzp_ord_1066",
+    "customer_id": "cust_2066",
+    "customer_name": "User_66",
+    "customer_phone": "+919876500066",
+    "amount": 2612.58,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1067_2651",
+    "order_id": "rzp_ord_1067",
+    "customer_id": "cust_2067",
+    "customer_name": "User_67",
+    "customer_phone": "+919876500067",
+    "amount": 1690.55,
+    "error_code": "BANK_SERVER_DOWN",
+    "category": "INFRA_FAILURE",
+    "confidence_score": 0.86,
+    "ground_truth_optimal_strategy": "alternate_method",
+    "ground_truth_will_convert_on": [
+      "alternate_method"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1068_9308",
+    "order_id": "rzp_ord_1068",
+    "customer_id": "cust_2068",
+    "customer_name": "User_68",
+    "customer_phone": "+919876500068",
+    "amount": 2622.35,
+    "error_code": "BANK_SERVER_DOWN",
+    "category": "INFRA_FAILURE",
+    "confidence_score": 0.86,
+    "ground_truth_optimal_strategy": "alternate_method",
+    "ground_truth_will_convert_on": [
+      "alternate_method"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1069_8702",
+    "order_id": "rzp_ord_1069",
+    "customer_id": "cust_2069",
+    "customer_name": "User_69",
+    "customer_phone": "+919876500069",
+    "amount": 7367.19,
+    "error_code": "BANK_SERVER_DOWN",
+    "category": "INFRA_FAILURE",
+    "confidence_score": 0.86,
+    "ground_truth_optimal_strategy": "alternate_method",
+    "ground_truth_will_convert_on": [
+      "alternate_method"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1070_9992",
+    "order_id": "rzp_ord_1070",
+    "customer_id": "cust_2070",
+    "customer_name": "User_70",
+    "customer_phone": "+919876500070",
+    "amount": 929.0,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": true
+  },
+  {
+    "event_id": "evt_1071_9336",
+    "order_id": "rzp_ord_1071",
+    "customer_id": "cust_2071",
+    "customer_name": "User_71",
+    "customer_phone": "+919876500071",
+    "amount": 8735.47,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1072_5370",
+    "order_id": "rzp_ord_1072",
+    "customer_id": "cust_2072",
+    "customer_name": "User_72",
+    "customer_phone": "+919876500072",
+    "amount": 1912.64,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1073_9121",
+    "order_id": "rzp_ord_1073",
+    "customer_id": "cust_2073",
+    "customer_name": "User_73",
+    "customer_phone": "+919876500073",
+    "amount": 7848.53,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1074_9866",
+    "order_id": "rzp_ord_1074",
+    "customer_id": "cust_2074",
+    "customer_name": "User_74",
+    "customer_phone": "+919876500074",
+    "amount": 3720.27,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1075_8065",
+    "order_id": "rzp_ord_1075",
+    "customer_id": "cust_2075",
+    "customer_name": "User_75",
+    "customer_phone": "+919876500075",
+    "amount": 8374.4,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1076_9614",
+    "order_id": "rzp_ord_1076",
+    "customer_id": "cust_2076",
+    "customer_name": "User_76",
+    "customer_phone": "+919876500076",
+    "amount": 4094.56,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1077_5379",
+    "order_id": "rzp_ord_1077",
+    "customer_id": "cust_2077",
+    "customer_name": "User_77",
+    "customer_phone": "+919876500077",
+    "amount": 6124.91,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1078_9717",
+    "order_id": "rzp_ord_1078",
+    "customer_id": "cust_2078",
+    "customer_name": "User_78",
+    "customer_phone": "+919876500078",
+    "amount": 3021.02,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1079_1548",
+    "order_id": "rzp_ord_1079",
+    "customer_id": "cust_2079",
+    "customer_name": "User_79",
+    "customer_phone": "+919876500079",
+    "amount": 6752.77,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1080_6257",
+    "order_id": "rzp_ord_1080",
+    "customer_id": "cust_2080",
+    "customer_name": "User_80",
+    "customer_phone": "+919876500080",
+    "amount": 984.9,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": true
+  },
+  {
+    "event_id": "evt_1081_5779",
+    "order_id": "rzp_ord_1081",
+    "customer_id": "cust_2081",
+    "customer_name": "User_81",
+    "customer_phone": "+919876500081",
+    "amount": 8313.79,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1082_1720",
+    "order_id": "rzp_ord_1082",
+    "customer_id": "cust_2082",
+    "customer_name": "User_82",
+    "customer_phone": "+919876500082",
+    "amount": 8665.62,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1083_1611",
+    "order_id": "rzp_ord_1083",
+    "customer_id": "cust_2083",
+    "customer_name": "User_83",
+    "customer_phone": "+919876500083",
+    "amount": 1081.43,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1084_9473",
+    "order_id": "rzp_ord_1084",
+    "customer_id": "cust_2084",
+    "customer_name": "User_84",
+    "customer_phone": "+919876500084",
+    "amount": 3931.09,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1085_6350",
+    "order_id": "rzp_ord_1085",
+    "customer_id": "cust_2085",
+    "customer_name": "User_85",
+    "customer_phone": "+919876500085",
+    "amount": 2591.83,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1086_6915",
+    "order_id": "rzp_ord_1086",
+    "customer_id": "cust_2086",
+    "customer_name": "User_86",
+    "customer_phone": "+919876500086",
+    "amount": 1195.86,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1087_9411",
+    "order_id": "rzp_ord_1087",
+    "customer_id": "cust_2087",
+    "customer_name": "User_87",
+    "customer_phone": "+919876500087",
+    "amount": 4942.65,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1088_3827",
+    "order_id": "rzp_ord_1088",
+    "customer_id": "cust_2088",
+    "customer_name": "User_88",
+    "customer_phone": "+919876500088",
+    "amount": 6191.67,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1089_7044",
+    "order_id": "rzp_ord_1089",
+    "customer_id": "cust_2089",
+    "customer_name": "User_89",
+    "customer_phone": "+919876500089",
+    "amount": 3863.18,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1090_9360",
+    "order_id": "rzp_ord_1090",
+    "customer_id": "cust_2090",
+    "customer_name": "User_90",
+    "customer_phone": "+919876500090",
+    "amount": 4385.41,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": true
+  },
+  {
+    "event_id": "evt_1091_6589",
+    "order_id": "rzp_ord_1091",
+    "customer_id": "cust_2091",
+    "customer_name": "User_91",
+    "customer_phone": "+919876500091",
+    "amount": 578.18,
+    "error_code": "BAD_REQUEST_PAYMENT_TIMED_OUT",
+    "category": "GATEWAY_TIMEOUT",
+    "confidence_score": 0.95,
+    "ground_truth_optimal_strategy": "instant_retry",
+    "ground_truth_will_convert_on": [
+      "instant_retry"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1092_1659",
+    "order_id": "rzp_ord_1092",
+    "customer_id": "cust_2092",
+    "customer_name": "User_92",
+    "customer_phone": "+919876500092",
+    "amount": 8965.82,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1093_2191",
+    "order_id": "rzp_ord_1093",
+    "customer_id": "cust_2093",
+    "customer_name": "User_93",
+    "customer_phone": "+919876500093",
+    "amount": 4799.02,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1094_8912",
+    "order_id": "rzp_ord_1094",
+    "customer_id": "cust_2094",
+    "customer_name": "User_94",
+    "customer_phone": "+919876500094",
+    "amount": 7986.35,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1095_4943",
+    "order_id": "rzp_ord_1095",
+    "customer_id": "cust_2095",
+    "customer_name": "User_95",
+    "customer_phone": "+919876500095",
+    "amount": 2921.39,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1096_6504",
+    "order_id": "rzp_ord_1096",
+    "customer_id": "cust_2096",
+    "customer_name": "User_96",
+    "customer_phone": "+919876500096",
+    "amount": 6479.09,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1097_8353",
+    "order_id": "rzp_ord_1097",
+    "customer_id": "cust_2097",
+    "customer_name": "User_97",
+    "customer_phone": "+919876500097",
+    "amount": 565.5,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1098_1932",
+    "order_id": "rzp_ord_1098",
+    "customer_id": "cust_2098",
+    "customer_name": "User_98",
+    "customer_phone": "+919876500098",
+    "amount": 8418.93,
+    "error_code": "PAYMENT_CANCELLED_BY_USER",
+    "category": "ABANDONED_CHECKOUT",
+    "confidence_score": 0.88,
+    "ground_truth_optimal_strategy": "discount_nudge",
+    "ground_truth_will_convert_on": [
+      "discount_nudge"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1099_9006",
+    "order_id": "rzp_ord_1099",
+    "customer_id": "cust_2099",
+    "customer_name": "User_99",
+    "customer_phone": "+919876500099",
+    "amount": 2746.96,
+    "error_code": "INSUFFICIENT_FUNDS",
+    "category": "BALANCE_DROP",
+    "confidence_score": 0.91,
+    "ground_truth_optimal_strategy": "delayed_reminder",
+    "ground_truth_will_convert_on": [
+      "delayed_reminder"
+    ],
+    "user_opted_out": false
+  },
+  {
+    "event_id": "evt_1100_3535",
+    "order_id": "rzp_ord_1100",
+    "customer_id": "cust_2100",
+    "customer_name": "User_100",
+    "customer_phone": "+919876500100",
+    "amount": 1820.31,
+    "error_code": "FRAUD_SUSPECTED_LOCK",
+    "category": "SECURITY_BLOCK",
+    "confidence_score": 0.55,
+    "ground_truth_optimal_strategy": "manual_escalation",
+    "ground_truth_will_convert_on": [],
+    "user_opted_out": true
+  }
+]
