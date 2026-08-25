@@ -2,7 +2,7 @@
 
 An AI-assisted revenue recovery agent built for the **Razorpay AI Buildathon — Track 03: AI Revenue Recovery**.
 
-The system processes failed or abandoned payment events, diagnoses the likely failure reason, recommends a bounded recovery strategy, applies deterministic safety controls, and records every decision in an auditable trail.
+PayBack processes failed or abandoned payment events, diagnoses the likely failure reason, recommends a bounded recovery strategy, applies deterministic safety and policy controls, and records decisions through an auditable state trail.
 
 > **Core principle: AI recommends; deterministic rules control execution.**
 
@@ -12,7 +12,7 @@ The system processes failed or abandoned payment events, diagnoses the likely fa
 
 Payment failures and checkout abandonment can result in significant revenue leakage.
 
-The goal of PayBack is to close the loop between:
+PayBack is designed to close the loop between:
 
 1. Detecting a failed or abandoned payment
 2. Diagnosing the failure
@@ -22,7 +22,7 @@ The goal of PayBack is to close the loop between:
 6. Escalating uncertain or blocked cases to human review
 7. Measuring recovery performance across a batch
 
-The system is evaluated against a **100-record synthetic payment dataset** rather than a single cherry-picked transaction.
+The system is evaluated against a **100-record synthetic payment dataset**, rather than a single cherry-picked transaction.
 
 ---
 
@@ -40,7 +40,7 @@ The system demonstrates:
 - Idempotency
 - Policy gating
 - Human-in-the-loop escalation
-- State transitions
+- Explicit state transitions
 - Auditability
 - Batch-level recovery metrics
 
@@ -50,7 +50,7 @@ The system demonstrates:
 
 ![PayBack Architecture](architecture.png)
 
-### Core workflow
+### Core Workflow
 
 ```text
 Synthetic Failed / Abandoned Payments
@@ -69,8 +69,8 @@ Synthetic Failed / Abandoned Payments
       Safe to act      Not safe
           │              │
           ▼              ▼
-   Razorpay Test     Human Review
-    Recovery             Queue
+   Test-mode Recovery   Human Review
+       Action              Queue
           │              │
           └──────┬───────┘
                  ▼
@@ -81,36 +81,36 @@ Synthetic Failed / Abandoned Payments
                  │
                  ▼
        Metrics / Ground Truth
-Design principle
+Design Principle
 
 The system deliberately separates reasoning from execution.
 
-AI-assisted logic can help diagnose an event and recommend a recovery strategy, but deterministic controls decide whether a financial recovery action is allowed.
+AI-assisted logic can help diagnose an event and recommend a recovery strategy, but deterministic controls decide whether a recovery action is allowed.
 
-This prevents an AI recommendation from directly triggering an unbounded action.
+This prevents an AI recommendation from directly triggering an unbounded financial action.
 
 🔐 Safety & Control Layer
 
 Confidence is treated as one input to the safety decision, not as the sole authorization mechanism.
 
-Additional controls can block or redirect an action.
+Additional deterministic controls can block, redirect, or escalate an action.
 
-Examples demonstrated by the system include:
+The current system demonstrates four important scenarios.
 
-1. Successful recovery
+1. Successful Recovery
 
 A valid payment failure is diagnosed and mapped to an appropriate recovery strategy.
 
 Example:
 
 BAD_REQUEST_PAYMENT_TIMED_OUT
-        ↓
-instant_retry
-        ↓
-Safety checks pass
-        ↓
-RECOVERED
-2. Duplicate event protection
+            ↓
+      instant_retry
+            ↓
+    Safety checks pass
+            ↓
+         RECOVERED
+2. Duplicate Event Protection
 
 Repeated webhook/event delivery is handled through idempotency.
 
@@ -118,7 +118,9 @@ Example:
 
 Original event
       ↓
-Processed
+  Processed
+      ↓
+Recovery action
 
 Duplicate event
       ↓
@@ -128,34 +130,37 @@ No second recovery action
 
 This prevents duplicate recovery actions when the same event is received more than once.
 
-3. Low-confidence escalation
+3. Low-Confidence Escalation
 
-When the system cannot make a sufficiently reliable decision, the event is not automatically executed.
+When the system cannot make a sufficiently reliable decision, it does not automatically execute the recovery action.
 
 Example:
 
 Confidence = 0.55
-        ↓
-Safety Gate
-        ↓
+       ↓
+  Safety Gate
+       ↓
 manual_escalation
-        ↓
+       ↓
 ESCALATED_HUMAN
-4. High-confidence policy halt
 
-A high confidence score does not automatically override a policy restriction.
+This demonstrates human-in-the-loop control.
+
+4. High-Confidence Policy Halt
+
+A high confidence score does not automatically override a deterministic policy restriction.
 
 Example:
 
 Confidence = 1.00
-        ↓
-POLICY_GATE
-        ↓
+       ↓
+  POLICY_GATE
+       ↓
 manual_escalation
-        ↓
+       ↓
 HALTED_POLICY
 
-This demonstrates the principle:
+This demonstrates an important principle:
 
 High confidence does not override deterministic safety policy.
 
@@ -163,8 +168,7 @@ High confidence does not override deterministic safety policy.
 
 The current synthetic evaluation contains 100 payment records.
 
-Current observed results:
-
+Current Observed Results
 Metric	Result
 Batch Size	100 orders
 Total Revenue at Risk	₹479,141.85
@@ -185,9 +189,9 @@ GMV Recovery Rate
 
 ≈ 12.4%
 
-The distinction between order recovery rate and GMV recovery rate is intentional.
+The distinction between Order Recovery Rate and GMV Recovery Rate is intentional.
 
-A system may recover fewer orders but still recover a meaningful amount of monetary value depending on the transaction amounts.
+A system may recover fewer orders while still recovering a meaningful amount of monetary value depending on transaction amounts.
 
 🔎 Failure Scenarios
 
@@ -200,16 +204,23 @@ FRAUD_SUSPECTED_LOCK
 
 The diagnostic layer maps known failure types to recovery strategies.
 
-Examples include:
+Examples:
 
 BAD_REQUEST_PAYMENT_TIMED_OUT
-        → instant_retry
+        ↓
+   instant_retry
+
 INSUFFICIENT_FUNDS
-        → delayed_reminder
+        ↓
+   delayed_reminder
+
 PAYMENT_CANCELLED_BY_USER
-        → discount_nudge
+        ↓
+    discount_nudge
+
 FRAUD_SUSPECTED_LOCK
-        → manual_escalation
+        ↓
+   manual_escalation
 
 Unknown or uncertain scenarios can use a fallback path and be routed toward human review rather than being blindly executed.
 
@@ -266,7 +277,7 @@ DIAGNOSED
    ↓
 HALTED_POLICY
 
-The state is recorded in the audit trail.
+The state and decision path are recorded in the audit trail.
 
 🛠️ Tech Stack
 Python
@@ -287,12 +298,25 @@ razorpay-revenue-recovery-agent/
 └── README.md
 app.py
 
-Streamlit interface for inspecting the recovery workflow, metrics, event details, exceptions, and audit information.
+Streamlit interface for inspecting:
 
+Recovery metrics
+Payment events
+Exceptions
+Audit information
+State transitions
+Ground-truth evaluation
 payback_engine.py
 
-Core processing and decision logic for payment failure diagnosis, recovery strategy selection, safety controls, state handling, and audit records.
+Core processing and decision logic for:
 
+Payment failure diagnosis
+Recovery strategy selection
+Safety controls
+Policy gates
+Idempotency
+State handling
+Audit records
 dataset_100.json
 
 Synthetic 100-record payment/event dataset used for batch evaluation.
@@ -310,14 +334,10 @@ Python dependencies required to run the application.
 git clone https://github.com/koushiksai6355-sketch/razorpay-revenue-recovery-agent.git
 cd razorpay-revenue-recovery-agent
 2. Create a virtual environment
-
-Windows:
-
+Windows
 python -m venv .venv
 .venv\Scripts\activate
-
-macOS/Linux:
-
+macOS/Linux
 python -m venv .venv
 source .venv/bin/activate
 3. Install dependencies
@@ -325,7 +345,7 @@ pip install -r requirements.txt
 4. Run the Streamlit application
 streamlit run app.py
 
-The application will open in the browser at the local Streamlit address shown in the terminal.
+The application will open at the local Streamlit address shown in the terminal.
 
 🧪 Evaluation Philosophy
 
@@ -345,7 +365,7 @@ Duplicate event handling
 Human review
 Audit trail
 
-The goal is to demonstrate not only that the agent can recommend an action, but also that it knows when not to act.
+The goal is to demonstrate not only that the system can recommend an action, but also that it knows when not to act.
 
 ⚠️ Synthetic Data & Test Environment
 
@@ -353,24 +373,24 @@ This project uses synthetic payment records and test-mode recovery behavior for 
 
 It does not process real customer payments or real customer financial information.
 
-The payment event structures and failure codes are used to model realistic payment-recovery scenarios for the buildathon prototype.
+The payment event structures and failure codes model realistic payment-recovery scenarios for the buildathon prototype.
 
 💡 What Makes the Approach Different
 
-The project does not treat an LLM as an unrestricted decision-maker.
+The project does not treat an AI model as an unrestricted decision-maker.
 
-Instead:
+Instead, the workflow is:
 
-AI reasoning
-     ↓
+AI-assisted reasoning
+        ↓
 Recommendation
-     ↓
+        ↓
 Deterministic validation
-     ↓
+        ↓
 Safety / Policy Gate
-     ↓
+        ↓
 Execute OR Escalate
-     ↓
+        ↓
 Audit
 
 This separation makes the workflow:
@@ -380,9 +400,11 @@ Bounded
 Auditable
 Safer to automate
 Easier to evaluate
-🎥 Demo
+🎥 Five-Minute Demo
 
-The five-minute demo demonstrates:
+The demo focuses on evidence rather than a feature tour.
+
+It demonstrates:
 
 Batch-level recovery metrics
 Successful payment recovery
@@ -390,13 +412,14 @@ Duplicate event blocking
 Low-confidence human escalation
 High-confidence policy halt
 Audit trail and state transitions
+The separation between AI recommendation and deterministic execution controls
 👤 Author
 
 Sai Koushik
 Mohan Babu University
 B.Tech — 2027
 
-Built for the Razorpay AI Buildathon — AI Revenue Recovery Track.
+Built for the Razorpay AI Buildathon — Track 03: AI Revenue Recovery.
 
 📌 Key Takeaway
 
@@ -406,6 +429,16 @@ The objective is not simply to generate a recovery message.
 
 The objective is to build a system that can:
 
-detect → diagnose → decide → safely act → measure → audit
+detect
+  ↓
+diagnose
+  ↓
+decide
+  ↓
+safely act
+  ↓
+measure
+  ↓
+audit
 
 while knowing when a human needs to take over.
